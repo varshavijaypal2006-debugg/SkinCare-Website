@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SkinCare Website</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        
+        <!-- bootstrap Icons link -->
+         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+        <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- start the navbar -->
+    <nav class="navbar navbar-expand-lg bg-white border-bottom">
+
+        <div class="container">
+
+            <!-- Logo -->
+            <a class="navbar-brand fw-bold Logo" href="#">
+                SkinCare
+            </a>
+
+
+            <!-- Mobile Menu Button -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+
+            <!-- Navbar-->
+            <div class="collapse navbar-collapse" id="navbarMenu">
+
+                <ul class="navbar-nav mx-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="home.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="products.html">Products</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="gallery.html">Gallery</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="blog.html">Blog</a>
+                    </li>
+
+                     <!-- <li class="nav-item">
+                        <a class="nav-link" href="cart.html">Cart</a>
+                    </li> -->
+
+                    <!-- <li class="nav-item">
+                        <a class="nav-link" href="login.html">Login</a>
+                    </li> -->
+
+                </ul>
+
+                <!-- Search section -->
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                    <!-- <button class="btn btn-outline-danger" type="submit">Search</button> -->
+
+
+                     <a href="login.html" class="text-dark fs-4">
+                        <i class="bi bi-person"></i>
+                    </a>
+
+
+                    <a href="cart.html" class="cart-icon">
+                <i class="bi bi-cart3"></i>
+                <span class="cart-icon" id="cartCount">4</span>
+            </a>
+
+                    
+                </form>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <!-- Hero banneer -->
+    <div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="skinproimg/banner.png" class="d-block w-100" height="500" alt="skincare banner">
+
+                <div class="carousel-caption text-start" style="bottom:auto; top:100px; left:8%;">
+                    <h1>Glow Naturally,</h1>
+                    <h1>Shine Confidently</h1>
+                    <p class="text: size 5px;">Give your skin the care it deserves</p>
+                    <button class="btn btn-danger">Shop Now</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Best Selling Products -->
+    <section class="best-selling py-2">
+        <div class="container py-5">
+            <h1 class="text-center mb-4">Best Selling Products</h1>
+
+            <div class="row g-4 best-btn">
+
+                <!-- Product 1 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="card h-100">
+
+                        <img src="skinproimg/facewash.png" class="card-img-top" alt="Glow Face Wash">
+
+                        <div class="card-body">
+                            <h5 class="card-title">Glow Face Wash</h5>
+                            <p class="card-text">₹699</p>
+
+                            <button class="btn w-100">Add to Cart</button>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <!-- Product 2 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="card h-100">
+
+                        <img src="skinproimg/serum1.png" class="card-img-top" alt="Brightening Serum">
+
+                        <div class="card-body">
+                            <h5 class="card-title">Brightening Serum</h5>
+                            <p class="card-text">₹599</p>
+
+                            <button class="btn  w-100">Add to Cart</button>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <!-- Product 3 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="card h-100">
+
+                        <img src="skinproimg/moisturizer2.png" class="card-img-top" height="195"
+                            alt="Hydra Moisturizer">
+
+                        <div class="card-body">
+                            <h5 class="card-title">Hydra Moisturizer</h5>
+                            <p class="card-text">₹409</p>
+
+                            <button class="btn  w-100"> Add to Cart</button>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <!-- Product 4 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="card h-100">
+
+                        <img src="skinproimg/sunscreen9.png" class="card-img-top" height="195" alt="Sun Shield SPF 50">
+
+                        <div class="card-body">
+                            <h5 class="card-title">Sun Shield SPF 50</h5>
+                            <p class="card-text">₹399</p>
+                            <button class="btn  w-100">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Spaecial Offer Section -->
+    <section class="special-offers">
+        <div class="offer-container">
+            <!-- Heading -->
+            <div class="text-center mb-4">
+                <h2>Special Offer</h2>
+                <p>Exclusive deals made for your skincare routine</p>
+            </div>
+
+            <!-- Offer Cards -->
+            <div class="row">
+
+
+                <!-- Card 1 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="offer-card">
+                        <div class="offer-icon">
+                        🏷️
+                        </div>
+
+                        <div class="offer-content">
+                            <h3>20% OFF</h3>
+                            <p>On All Serums</p>
+                            <button>Shop Now</button>
+                        </div>
+                    
+                    </div>
+                </div>
+
+                <!-- card 2 -->
+                <div class="col-lg-3 co-md-6">
+                    <div class="offer-card">
+                        <div class="offer-icon">
+                        💧
+                        </div>
+
+                        <div class="offer-content">
+                            <h3>15% OFF</h3>
+                            <p>On All Cleanser</p>
+                            <button>Shop Now</button>
+                        </div>
+                    </div>
+                </div>
+
+              
+                <!-- card 3 -->
+                <div class="col-lg-3 co-md-6">
+                    <div class="offer-card">
+                        <div class="offer-icon">
+                        🧴
+                        </div>
+
+                        <div class="offer-content">
+                            <h3>10% OFF</h3>
+                            <p>On All Moisturizers</p>
+                            <button>Shop Now</button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- card 4 -->
+                <div class="col-lg-3 co-md-6">
+                    <div class="offer-card">
+                        <div class="offer-icon">
+                        🎁
+                        </div>
+
+                        <div class="offer-content">
+                            <h3>Free Gift</h3>
+                            <p>On Order Above ₹999</p>
+                            <button>Shop Now</button>
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

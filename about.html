@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SkinCare Website</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <!-- bootstrap Icons link -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg bg-white border-bottom">
+
+        <div class="container">
+
+            <!-- Logo -->
+            <a class="navbar-brand fw-bold Logo" href="#">
+                SkinCare
+            </a>
+
+
+            <!-- Mobile Menu Button -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+
+            <!-- Navbar-->
+            <div class="collapse navbar-collapse" id="navbarMenu">
+
+                <ul class="navbar-nav mx-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="home.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="products.html">Products</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="about.html">About</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="gallery.html">Gallery</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="blog.html">Blog</a>
+                    </li>
+
+                    <!-- <li class="nav-item">
+                        <a class="nav-link" href="cart.html">Cart</a>
+                    </li> -->
+
+                </ul>
+
+                <!-- Search section -->
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                    <!-- <button class="btn btn-outline-danger" type="submit">Search</button> -->
+
+                    <a href="login.html" class="text-dark fs-4">
+                        <i class="bi bi-person"></i>
+                    </a>
+
+                    <a href="cart.html" class="cart-icon">
+                        <i class="bi bi-cart3"></i>
+                        <span id="cartCount">4</span>
+                    </a>
+                </form>
+
+            </div>
+
+        </div>
+
+    </nav>
+    <!-- End the Navbar Section-->
+
+
+    <!-- Start the About Page -->
+    <section class="our-story">
+        <div class="about-container">
+            <div class="story-row">
+
+                <!-- Add the Image of about Page -->
+
+                <div class="about-image">
+                    <img src="skinproimg/aboutimg.png.jpeg" alt="about Image">
+                </div>
+
+                <!-- Content of the heading -->
+                <div class="about-content">
+                    <h2>About Us</h2>
+                    <p>SkinCare was founded with a simple idea to bring effective, Safe,
+                        and high-quality skincare products to everyone
+                    </p>
+
+                    <p>
+                        We carefully select integrdients that are gentle on the skin and
+                        deliver real results. From daily care to advanced treatments, we
+                        are here to support your skincare journey
+                    </p>
+
+                    <a href="products.html" class="about-btn">Explore Our Products
+                    </a>
+
+
+                </div>
+
+
+
+
+
+            </div>
+
+        </div>
+    </section>
+
+    <!--Why Choose Us-->
+    <section class="why-us">
+        <div class="choose-container">
+            <div class="choose-title">
+                <h2>Why Choose Us?</h2>
+            </div>
+
+            <div class="why-row">
+                <div class="why-card">
+                    <div class="why-icon"> <svg
+                            xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                            class="bi bi-leaf-fill" viewBox="0 0 16 16">
+                            <path
+                                d="M1.4 1.7c.217.289.65.84 1.725 1.274 1.093.44 2.885.774 5.834.528 2.02-.168 3.431.51 4.326 1.556C14.161 6.082 14.5 7.41 14.5 8.5q0 .344-.027.734C13.387 8.252 11.877 7.76 10.39 7.5c-2.016-.288-4.188-.445-5.59-2.045-.142-.162-.402-.102-.379.112.108.985 1.104 1.82 1.844 2.308 2.37 1.566 5.772-.118 7.6 3.071.505.8 1.374 2.7 1.75 4.292.07.298-.066.611-.354.715a.7.7 0 0 1-.161.042 1 1 0 0 1-1.08-.794c-.13-.97-.396-1.913-.868-2.77C12.173 13.386 10.565 14 8 14c-1.854 0-3.32-.544-4.45-1.435-1.124-.887-1.889-2.095-2.39-3.383-1-2.562-1-5.536-.65-7.28L.73.806z" />
+                        </svg>
+                    </div>
+                    <h3>Safe Ingredients</h3>
+                    <p>We use gentle, skin-friendly intgredients for all skin type</p>
+                </div>
+
+                <div class="why-card">
+                    <div class="why-icon"> <i class="bi bi-award"></i>
+                    </div>
+                    <h3>Quality You Trust</h3>
+                    <p>High-quality products that deliver visble results.</p>
+                </div>
+
+                <div class="why-card">
+                    <div class="why-icon"> <i class="bi bi-heart"></i>
+                    </div>
+                    <h3>Cruelty Free</h3>
+                    <p>We care about animals and follow cruelty-free practices</p>
+                </div>
+
+                <div class="why-card">
+                    <div class="why-icon"> <i class="bi bi-heart-fill"></i>
+                    </div>
+                    <h3>Made With Care</h3>
+                    <p>Every product is made with love and strict quality checks</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- About Our Mission -->
+    <section class="our-mission">
+        <div class="mission-container">
+            <div class="mission-box">
+                <div class="mission-icon"> <i class="bi bi-heart"></i>
+
+                </div>
+
+                <div class="mission-content">
+                    <h2>Our Mission</h2>
+                    <p>Our mission is to make skincare simple, effective, and accessible
+                        for everyone. We want you to feel bautiful in your own skin,
+                        every day.
+                    </p>
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+
+
+
+
+</body>
+
+</html>

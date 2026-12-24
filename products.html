@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SkinCare Website</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <!-- bootstrap Icons link -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg bg-white border-bottom">
+
+        <div class="container">
+
+            <!-- Logo -->
+            <a class="navbar-brand fw-bold Logo" href="#">
+                SkinCare
+            </a>
+
+
+            <!-- Mobile Menu Button -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+
+            <!-- Navbar-->
+            <div class="collapse navbar-collapse" id="navbarMenu">
+
+                <ul class="navbar-nav mx-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="home.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="products.html">Products</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="gallery.html">Gallery</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="blog.html">Blog</a>
+                    </li>
+
+                    <!-- <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li> -->
+
+                </ul>
+
+                <!-- Search section -->
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                    <!-- <button class="btn btn-outline-danger" type="submit">Search</button> -->
+
+
+                    <a href="login.html" class="text-dark fs-4">
+                        <i class="bi bi-person"></i>
+                    </a>
+
+
+                    <a href="cart.html" class="cart-icon">
+                        <i class="bi bi-cart3"></i>
+                        <span class="cart-icon" id="cartCount">4</span>
+                    </a>
+                </form>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+
+
+    <!--Create product header-->
+
+    <section class="product-header">
+        <div class="-product text-center">
+            <h1>Our Products</h1>
+            <!-- <p>
+                <span>Home</span> &nbsp; &nbsp;
+                <button class="btn product-btn active">Product</button>
+            </p> -->
+        </div>
+    </section>
+    <!-- End the product header -->
+
+    <!-- Products Section -->
+    <section class="products-container">
+
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h3>Categories</h3>
+
+            <ul>
+                <li class="selected">All Products</li>
+                <li>Cleanser</li>
+                <li>Serum</li>
+                <li>Moisturizer</li>
+                <li>Sunscreen</li>
+                <li>Face Mask</li>
+                <li>Lip Care</li>
+            </ul>
+
+            <!-- product price section -->
+            <div class="price-section">
+
+                <h3>Price Range</h3>
+
+                <div class="price">
+                    <span>₹0</span>
+                    <span>₹1000</span>
+                </div>
+
+                <input type="range" min="0" max="1000" value="1000">
+
+                <button>Filter</button>
+
+            </div>
+
+        </aside>
+
+        <!-- Product Grid -->
+        <main class="product-area">
+
+            <div class="product-grid">
+
+
+                <!-- Product 1 -->
+                <div class="product-card">
+
+                    <div class="heart">♡</div>
+
+                    <div class="product-image">
+                        <img src="skinproimg/product1.png" alt="Rose Water">
+                    </div>
+
+                    <div class="product-details">
+                        <h3>Rise & Sake Sleeping Mask</h3>
+                        <p class="product-price">₹499</p>
+                        <!-- Star Rating  -->
+                        <div class="rating">
+                            <span>★</span>
+                            <span>★</span>
+                            <span>★</span>
+                            <span>★</span>
+                            <span>★</span>
+                            <small>4.5 (124 reviews)</small>
+                        </div>
+                        <p class="product-description">An overnight mask that deeply hydrates and leaves skin,
+                            smooth, and refreshed.
+                        </p>
+
+                        <button class="cart-btn"> <i class="bi bi-cart3"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+
+
+                <!-- Product 2 -->
+                <div class="product-card">
+
+                    <div class="heart">♡</div>
+
+                    <div class="product-image">
+                        <img src="skinproimg/product2.png" alt="Eye Cream">
+                    </div>
+
+                    <div class="product-details">
+                        <h3>Under Eyes Cream</h3>
+                        <p class="product-price">₹669</p>
+                         <!-- Star Rating  -->
+                        <div class="rating">
+                            <span>★</span>
+                            <span>★</span>
+                            <span>★</span>
+                            <span>★</span>
+                            <span>★</span>
+                            <small>4.3 (96 reviews)</small>
+                        </div>
+                        <p class="product-description">A lightwaight eye cream that hydrates dedicate 
+                        under-eye area for a refreshed look.</p>
+
+                        <button class="cart-btn"> <i class="bi bi-cart3"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+
+                <!-- Product 3 -->
+                <div class="product-card">
+
+                    <div class="heart">♡</div>
+
+                    <div class="product-image">
+                        <img src="skinproimg/product3.png" alt="Sunscream">
+                    </div>
+
+                    <div class="product-details">
+                        <h3>Neutrogena Ultra Dry-Touch Sunscream</h3>
+                        <p class="product-price">₹999</p>
+                        <div class="rating">
+                            <span>★</span>
+                            <span>★</span>
+                            <span>★</span>
+                            <span>★</span>
+                            <span>★</span>
+                            <small>4.2 (78 reviews)</small>
+                        </div>
+                        <p class="product-description">Lightweight sunscreen that helps protect skin from
+                            harmful UV rays.</p>
+
+                        <button class="cart-btn"><i class="bi bi-cart3"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+
+                <!-- Product 4 -->
+                <div class="product-card">
+
+                    <div class="heart">♡</div>
+
+                    <div class="product-image">
+                        <img src="skinproimg/product4.jpeg" alt="Night Serum">
+                    </div>
+
+                    <div class="product-details">
+                        <h3>Advanced Night Repair Serum</h3>
+                        <p class="product-price">₹1,250</p>
+                        <div class="rating">
+                            <span>★</span>
+                            <span>★</span>
+                            <span>★</span>
+                            <span>★</span>
+                            <span>★</span>
+                            <small>4.5 (124 reviews)</small>
+                        </div>
+                        <p class="product-description">A lightwaight serum that hydrates skin gives
+                            a smooth and radient-looking appearance.</p>
+
+                        <button class="cart-btn"><i class="bi bi-cart3"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+
+
+                <!-- Product 5 -->
+                <div class="product-card">
+
+                    <div class="heart">♡</div>
+
+                    <div class="product-image">
+                        <img src="skinproimg/product5.png" alt="Glow Face Wash">
+                    </div>
+
+                    <div class="product-details">
+                        <h3>Rose Water Face Mist</h3>
+                        <p class="product-price">₹499</p>
+                         <!-- Star Rating  -->
+                        <div class="rating">
+                            <span>★</span>
+                            <span>★</span>
+                            <span>★</span>
+                            <span>★</span>
+                            <span>★</span>
+                            <small>4.5 (124 reviews)</small>
+                        </div>
+                        <p class="product-description">A refreshing face mist that hydrates and instantil
+                            refreshes tried-looking skin.</p>
+
+                        <button class="cart-btn"><i class="bi bi-cart3"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+
+
+                <!-- Product 6 -->
+                <div class="product-card">
+
+                    <div class="heart">♡</div>
+
+                    <div class="product-image">
+                        <img src="skinproimg/product6.png" alt="Glow Face Wash">
+                    </div>
+
+                    <div class="product-details">
+                        <h3>CeraVe Daily Moisturizing Cream</h3>
+                        <p class="product-price">₹599</p>
+                         <!-- Star Rating  -->
+                        <div class="rating">
+                            <span>★</span>
+                            <span>★</span>
+                            <span>★</span>
+                            <span>★</span>
+                            <span>★</span>
+                            <small>4.5 (124 reviews)</small>
+                        </div>
+                        <p class="product-description">A daily moisturizer that provides long-lasting
+                            hydration & helps supports the skin barrier.
+                        </p>
+
+                        <button class="cart-btn"><i class="bi bi-cart3"></i> Add to Cart</button>
+                    </div>
+                </div>
+
+
+                <!-- Start the pagination Page -->
+                <!-- <nav aria-label="Page navigation example">
+                    <ul class="pagination">
+                        <li class="page-item"><a class="page-link" href="#">Previous</a></li>
+                        <li class="page-item"><a class="page-link" href="#">1</a></li>
+                        <li class="page-item"><a class="page-link" href="#">2</a></li>
+                        <li class="page-item"><a class="page-link" href="#">3</a></li>
+                        <li class="page-item"><a class="page-link" href="#">Next</a></li>
+                    </ul>
+                </nav> -->
+
+
+                <div class="pagination">
+                    <button class="current">1</button>
+                    <button>2</button>
+                    <button>3</button>
+                    <button>Next →</button>
+                </div>
+
+
+
+            </div>
+        </main>
+    </section>
+</body>
+
+</html>

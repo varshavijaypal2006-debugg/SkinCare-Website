@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SkinCare Website</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- bootstrap Icons link -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg bg-white border-bottom">
+
+        <div class="container">
+
+            <!-- Logo -->
+            <a class="navbar-brand fw-bold Logo" href="#">
+                SkinCare
+            </a>
+
+
+            <!-- Mobile Menu Button -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+
+            <!-- Navbar-->
+            <div class="collapse navbar-collapse" id="navbarMenu">
+
+                <ul class="navbar-nav mx-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="home.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="products.html">Products</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="gallery.html">Gallery</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="blog.html">Blog</a>
+                    </li>
+
+                    <!-- <li class="nav-item">
+                        <a class="nav-link" href="cart.html">Cart</a>
+                    </li> -->
+
+                </ul>
+
+                <!-- Search section -->
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                    <!-- <button class="btn btn-outline-danger" type="submit">Search</button> -->
+
+
+                    <a href="login.html" class="text-dark fs-4">
+                        <i class="bi bi-person"></i>
+                    </a>
+
+
+                    <a href="cart.html" class="cart-icon">
+                        <i class="bi bi-cart3"></i>
+                        <span id="cartCount">4</span>
+                    </a>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+
+    <!--Create Our Blog header-->
+
+    <!-- <section class="our-blog">
+        <div class="-blog text-center">
+            <h1>Our Blog</h1>
+            <p>
+                <span>Home</span> &nbsp; &nbsp;
+                <button class="btn blog-btn active">Blog</button>
+            </p>
+        </div>
+    </section>
+    End the product header -->
+
+
+
+
+    <!-- Start Our Blog Section -->
+    <section class="blog-categories">
+        <div class="container">
+
+            <h2>Our Blog</h2>
+            <p>Explore skincare tips, routines and beauty guides</p>
+
+            <div class="category-buttons">
+                <button class="category-btn active">All</button>
+                <button class="category-btn">Skincare Tips</button>
+                <button class="category-btn">Skin Routine</button>
+                <button class="category-btn">Product Guide</button>
+                <button class="category-btn">Natural Beauty</button>
+                <button class="category-btn">Lifestyle</button>
+            </div>
+        </div>
+    </section>
+    <!-- copy -->
+    <!-- Latest Articles Section -->
+    <section class="latest-blogs">
+        <div class="container">
+
+            <h2>Latest Articles</h2>
+            <p>Discover tips and guides for healthy, glowing skin</p>
+
+            <div class="blog-grid">
+
+                <!-- Blog Card 1 -->
+                <div class="blog-card">
+                    <img src="skinproimg/blog1.png" alt="Skincare Routine">
+
+                    <div class="blog-content">
+                        <span>Skincare Tips</span>
+                        <h3>5 Steps for a Perfect Skincare Routine</h3>
+                        <p>
+                            Learn simple steps to build an effective skincare
+                            routine for healthy and glowing skin.
+                        </p>
+                        <a href="#">Read More →</a>
+                    </div>
+                </div>
+
+                <!-- Blog Card 2 -->
+                <div class="blog-card">
+                    <img src="skinproimg/blog2.png" alt="Sunscreen">
+
+                    <div class="blog-content">
+                        <span>Product Guide</span>
+                        <h3>Why Sunscreen Is Important Every Day</h3>
+                        <p>
+                            Discover why sunscreen is an essential part of
+                            your daily skincare routine.
+                        </p>
+                        <a href="#">Read More →</a>
+                    </div>
+                </div>
+
+                <!-- Blog Card 3 -->
+                <div class="blog-card">
+                    <img src="skinproimg/blog3.jpeg" alt="Moisturizer">
+
+                    <div class="blog-content">
+                        <span>Skin Routine</span>
+                        <h3>How to Keep Your Skin Hydrated</h3>
+                        <p>
+                            Simple tips to keep your skin soft, smooth
+                            and beautifully hydrated.
+                        </p>
+                        <a href="#">Read More →</a>
+                    </div>
+                </div>
+
+                <!-- Blog Card 4 -->
+                <div class="blog-card">
+                    <img src="skinproimg/blog4.jpeg" alt="Natural Beauty">
+
+                    <div class="blog-content">
+                        <span>Natural Beauty</span>
+                        <h3>Natural Ingredients for Healthy Skin</h3>
+                        <p>
+                            Explore popular natural ingredients that can
+                            support a healthy skincare routine.
+                        </p>
+                        <a href="#">Read More →</a>
+                    </div>
+                </div>
+
+                <!-- Blog Card 5 -->
+                <div class="blog-card">
+                    <img src="skinproimg/blog5.jpeg" alt="Face Serum">
+
+                    <div class="blog-content">
+                        <span>Product Guide</span>
+                        <h3>How to Choose the Right Face Serum</h3>
+                        <p>
+                            Understand how to choose a serum according
+                            to your skincare needs.
+                        </p>
+                        <a href="#">Read More →</a>
+                    </div>
+                </div>
+
+                <!-- Blog Card 6 -->
+                <div class="blog-card">
+                    <img src="skinproimg/blog6.png" alt="Night Skincare">
+
+                    <div class="blog-content">
+                        <span>Skin Routine</span>
+                        <h3>Morning vs Night Skincare Routine</h3>
+                        <p>
+                            Learn which skincare products are suitable
+                            for your morning and night routine.
+                        </p>
+                        <a href="#">Read More →</a>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+</body>
+
+</html>
